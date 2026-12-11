@@ -1,0 +1,40 @@
+{
+  "id": "smoke-vice-and-a-slice",
+  "title": "The Smoke: Vice & A Slice",
+  "description": "55 Character Play presets, twelve networked arcade cabinets, persistent shared businesses and five original playable venue Scenes for The Smoke. Alpha: see the implementation status and live acceptance checklist.",
+  "version": "0.3.0-alpha.1",
+  "authors": [
+    {
+      "name": "Asmo, Pacts & Polyhedrals (Ben Vale)",
+      "url": "https://www.patreon.com/pactsandpolyhedrals"
+    }
+  ],
+  "url": "https://github.com/pacts-and-polyhedrals/smoke-vice-and-a-slice",
+  "manifest": "https://github.com/pacts-and-polyhedrals/smoke-vice-and-a-slice/releases/latest/download/module.json",
+  "download": "https://github.com/pacts-and-polyhedrals/smoke-vice-and-a-slice/releases/download/v0.3.0-alpha.1/smoke-vice-and-a-slice-v0.3.0-alpha.1.zip",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "the-smoke",
+        "type": "system",
+        "manifest": "https://github.com/pacts-and-polyhedrals/the-smoke/releases/latest/download/system.json",
+        "compatibility": {
+          "minimum": "0.5.27-rc.14"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "module/main.mjs"
+  ],
+  "styles": [
+    "styles.css"
+  ],
+  "license": "LICENSE",
+  "readme": "README.md",
+  "socket": true
+}

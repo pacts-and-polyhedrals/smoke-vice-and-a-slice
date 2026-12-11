@@ -1,0 +1,123 @@
+{
+  "name": "Bowl Movement — Third Half Lanes",
+  "width": 2800,
+  "height": 2000,
+  "padding": 0.05,
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft"
+  },
+  "background": {
+    "src": "modules/smoke-vice-and-a-slice/assets/bowl-movement.svg"
+  },
+  "tokenVision": false,
+  "globalLight": true,
+  "environment": {
+    "globalLight": {
+      "enabled": true
+    }
+  },
+  "navigation": true,
+  "walls": [
+    {
+      "c": [
+        100,
+        100,
+        2700,
+        100
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        100,
+        100,
+        100,
+        1900
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        2700,
+        100,
+        2700,
+        1900
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        700,
+        100,
+        700,
+        1250
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        1300,
+        100,
+        1300,
+        1250
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        1900,
+        100,
+        1900,
+        1250
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    }
+  ],
+  "lights": [],
+  "notes": [],
+  "flags": {
+    "smoke-vice-and-a-slice": {
+      "mapId": "bowl-movement",
+      "mapVersion": 1,
+      "anchor": "LY5",
+      "entry": {
+        "x": 1300,
+        "y": 1750
+      },
+      "mapRules": "Physical scenery and activity props. Sporting outcomes use the labelled Character Play preset."
+    }
+  }
+}

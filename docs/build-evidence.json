@@ -1,0 +1,410 @@
+{
+  "module": "smoke-vice-and-a-slice",
+  "version": "0.1.0-alpha.1",
+  "date": "2026-10-23",
+  "systemBaseline": "0.5.27-rc.3",
+  "systemZipSHA256": "4d625437fd5815b92512fff50148ae6c44f797793f0a202df41938c08607353a",
+  "moduleTests": {
+    "total": 102,
+    "passed": 102,
+    "failed": 0,
+    "environment": "Node v24.19.0; explicit Foundry stand-ins"
+  },
+  "browser": {
+    "checks": 19,
+    "catalogueViews": 55,
+    "directCabinets": 12,
+    "errors": [],
+    "overflow": false
+  },
+  "coreBaseline": {
+    "total": 76,
+    "passed": 76,
+    "scope": "unmodified core source, not a live combined module/world test",
+    "suites": [
+      {
+        "suite": "advancement.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "audit-chase.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "audit-world.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "branding-manifest.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "branding-release.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "capabilities.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "chase-decisions.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "chase-ownership.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "chase-settings.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "chase.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "combat-flow.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "combat-rules.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "console-template.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "context-and-areas-v2.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "driving-prompt-resolution.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "driving.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "escape-move.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "extras-0-5.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "fence.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "full-auto-blocker.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "full-auto.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "graffiti-authority.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "graffiti-core.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "graffiti-drop-to-paint.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "graffiti-pieces.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "heat-guides.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "heat-scaling.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "hires.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "item-actions-v2.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "items.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "jobs-e2e.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "journal-upgrade.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "maps-import.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "merged-0-1-3.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "merged-branch-preservation.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "merged-context-bridge.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "migration.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "mission-contracts-v2.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "mission-playthrough.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "mission-preflight-v2.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "mission-property-catalogue.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "mission-props-transit.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "mission-runtime-v2.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "missions.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "player-right-click.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "player-theft.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "police-chat-recovery.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "police-reinforcements.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "radio-studio-beta.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "radio-war.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "radio-webplayer-fallback.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "recovery-contract.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "release-manifest.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "rep-milestones.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "requests.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "resources-and-orders.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "rules.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "satnav-missions.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "satnav.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "service-police-visibility.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "shops.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "slow-guard.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "smoke-import.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "speed-dice-refresh.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "stat-balance.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "tag-studio-v14-startup.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "tagging-mission-canvas.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "tagging-missions-e2e.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "token-builder.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "token-hook-safety.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "traffic.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "vehicle-ambient-crew.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "venue-commerce-v2.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "venue-coverage.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "venues.test.mjs",
+        "passed": true,
+        "tail": ""
+      },
+      {
+        "suite": "watch-conditions.test.mjs",
+        "passed": true,
+        "tail": ""
+      }
+    ]
+  },
+  "liveFoundryTested": false,
+  "liveForgeTested": false,
+  "fullBuildPlanComplete": false
+}

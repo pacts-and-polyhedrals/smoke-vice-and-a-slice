@@ -1,0 +1,13 @@
+{
+  "name": "smoke-vice-and-a-slice",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts-check.mjs"
+  },
+  "version": "0.3.0-alpha.1",
+  "engines": {
+    "node": ">=24"
+  }
+}

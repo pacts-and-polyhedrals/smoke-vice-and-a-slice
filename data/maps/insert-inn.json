@@ -1,0 +1,484 @@
+{
+  "name": "The Insert Inn",
+  "width": 3200,
+  "height": 2400,
+  "padding": 0.05,
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft"
+  },
+  "background": {
+    "src": "modules/smoke-vice-and-a-slice/assets/insert-inn.svg"
+  },
+  "tokenVision": false,
+  "globalLight": true,
+  "environment": {
+    "globalLight": {
+      "enabled": true
+    }
+  },
+  "navigation": true,
+  "walls": [
+    {
+      "c": [
+        100,
+        100,
+        3100,
+        100
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        100,
+        100,
+        100,
+        1500
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        100,
+        1500,
+        100,
+        1700
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 1
+    },
+    {
+      "c": [
+        100,
+        1700,
+        100,
+        2300
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        3100,
+        100,
+        3100,
+        2300
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        100,
+        2300,
+        3100,
+        2300
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        2000,
+        100,
+        2000,
+        1150
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        2000,
+        1150,
+        2000,
+        1350
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 1
+    },
+    {
+      "c": [
+        2000,
+        1350,
+        2000,
+        1500
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        2000,
+        800,
+        2400,
+        800
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        2400,
+        800,
+        2600,
+        800
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 1
+    },
+    {
+      "c": [
+        2600,
+        800,
+        3100,
+        800
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        900,
+        1750,
+        900,
+        2300
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        1500,
+        1750,
+        1500,
+        2300
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        2000,
+        1750,
+        2000,
+        2300
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        2500,
+        1750,
+        2500,
+        2300
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        100,
+        1750,
+        400,
+        1750
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        400,
+        1750,
+        600,
+        1750
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 1
+    },
+    {
+      "c": [
+        600,
+        1750,
+        900,
+        1750
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        900,
+        1750,
+        1100,
+        1750
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        1100,
+        1750,
+        1300,
+        1750
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 1
+    },
+    {
+      "c": [
+        1300,
+        1750,
+        1500,
+        1750
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        1500,
+        1750,
+        1650,
+        1750
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        1650,
+        1750,
+        1850,
+        1750
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 1
+    },
+    {
+      "c": [
+        1850,
+        1750,
+        2000,
+        1750
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        2000,
+        1750,
+        2150,
+        1750
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        2150,
+        1750,
+        2350,
+        1750
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 1
+    },
+    {
+      "c": [
+        2350,
+        1750,
+        2500,
+        1750
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        2500,
+        1750,
+        2700,
+        1750
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        2700,
+        1750,
+        2900,
+        1750
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 1
+    },
+    {
+      "c": [
+        2900,
+        1750,
+        3100,
+        1750
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    }
+  ],
+  "lights": [
+    {
+      "x": 900,
+      "y": 750,
+      "config": {
+        "dim": 18,
+        "bright": 8,
+        "color": "#55cfc0",
+        "alpha": 0.15
+      }
+    }
+  ],
+  "notes": [],
+  "flags": {
+    "smoke-vice-and-a-slice": {
+      "mapId": "insert-inn",
+      "mapVersion": 1,
+      "anchor": "HC8",
+      "entry": {
+        "x": 1550,
+        "y": 1550
+      },
+      "mapRules": "Physical scenery and activity props. Sporting outcomes use the labelled Character Play preset."
+    }
+  }
+}

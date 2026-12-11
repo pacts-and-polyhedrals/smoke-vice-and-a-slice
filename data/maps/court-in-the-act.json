@@ -1,0 +1,38 @@
+{
+  "name": "Court in the Act — Community Sports",
+  "width": 3000,
+  "height": 2200,
+  "padding": 0.05,
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft"
+  },
+  "background": {
+    "src": "modules/smoke-vice-and-a-slice/assets/court-in-the-act.svg"
+  },
+  "tokenVision": false,
+  "globalLight": true,
+  "environment": {
+    "globalLight": {
+      "enabled": true
+    }
+  },
+  "navigation": true,
+  "walls": [],
+  "lights": [],
+  "notes": [],
+  "flags": {
+    "smoke-vice-and-a-slice": {
+      "mapId": "court-in-the-act",
+      "mapVersion": 1,
+      "anchor": "HM1 / HM6",
+      "entry": {
+        "x": 1400,
+        "y": 1950
+      },
+      "mapRules": "Physical scenery and activity props. Sporting outcomes use the labelled Character Play preset."
+    }
+  }
+}

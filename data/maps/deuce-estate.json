@@ -1,0 +1,207 @@
+{
+  "name": "Deuce Estate — Public Tennis Courts",
+  "width": 3000,
+  "height": 2200,
+  "padding": 0.05,
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft"
+  },
+  "background": {
+    "src": "modules/smoke-vice-and-a-slice/assets/deuce-estate.svg"
+  },
+  "tokenVision": false,
+  "globalLight": true,
+  "environment": {
+    "globalLight": {
+      "enabled": true
+    }
+  },
+  "navigation": true,
+  "walls": [
+    {
+      "c": [
+        100,
+        100,
+        1400,
+        100
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        100,
+        100,
+        100,
+        1600
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        1400,
+        100,
+        1400,
+        1600
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        100,
+        1600,
+        550,
+        1600
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        850,
+        1600,
+        1400,
+        1600
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        550,
+        1600,
+        850,
+        1600
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 1
+    },
+    {
+      "c": [
+        1600,
+        100,
+        2900,
+        100
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        1600,
+        100,
+        1600,
+        1600
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        2900,
+        100,
+        2900,
+        1600
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        1600,
+        1600,
+        2050,
+        1600
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        2350,
+        1600,
+        2900,
+        1600
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "c": [
+        2050,
+        1600,
+        2350,
+        1600
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "door": 1,
+      "ds": 1
+    }
+  ],
+  "lights": [],
+  "notes": [],
+  "flags": {
+    "smoke-vice-and-a-slice": {
+      "mapId": "deuce-estate",
+      "mapVersion": 1,
+      "anchor": "ON2 / CG6",
+      "entry": {
+        "x": 1400,
+        "y": 1950
+      },
+      "mapRules": "Physical scenery and activity props. Sporting outcomes use the labelled Character Play preset."
+    }
+  }
+}
